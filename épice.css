@@ -1,0 +1,334 @@
+main{
+    height: 100%;
+    width: 100%;
+}
+.navbar{
+   height: 12vh;
+    width: 100%; 
+    background: linear-gradient(to right,orangered,yellow); 
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.produit{
+    height: 10vh;
+    width: 100%; 
+     border-bottom: 1px solid gray;
+     display: flex;
+}
+.grand{
+   height: 90vh;
+    width: 98%; 
+    margin: 1vh; 
+    display: flex;
+     
+}
+.grand_1{
+   height: 88vh;
+    width: 99%; 
+    margin: 1vh;  
+}
+.grand_2{
+   height: 88vh;
+    width: 99%;
+    margin: 1vh;    
+}
+.one{
+    height: 20vh;
+    width: 98%; 
+    margin: 1,5vh; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    border-radius: 15px;
+
+}
+.two{
+    height: 20vh;
+    width: 98%; 
+    margin: 1vh;  
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    border-radius: 15px; 
+}
+.three{
+    height: 20vh;
+    width: 98%; 
+    margin: 1vh; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    border-radius: 15px;   
+}
+.four{
+ height: 20vh;
+    width: 98%; 
+    margin: 1vh;  
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    border-radius: 15px;  
+}
+.un{
+height: 20vh;
+    width: 98%;  
+    margin: 1vh;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    border-radius: 15px;
+}
+.deux{
+height: 20vh;
+    width: 98%;  
+    margin: 1vh;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    border-radius: 15px;
+}
+.trois{
+height: 20vh;
+    width: 98%; 
+    margin: 1vh;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    border-radius: 15px;
+}
+.quatre{
+ height: 20vh;
+    width: 98%; 
+    margin: 1vh; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    border-radius: 15px;  
+}
+.one_1{
+    height: 8vh;
+    width: 70%;  
+    margin-left: 2vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    color: rgb(65, 65, 129);
+    margin-top: 2vh;
+    font-size: 25px;
+    
+
+}
+.one_2{
+    height: 4vh;
+    width: 40%; 
+     margin-left: 16vh; 
+     justify-content: center;
+    display: flex;
+    align-items: center;
+    color: green;
+    
+}
+.two_1{
+height: 8vh;
+    width: 70%;  
+    margin-left: 2vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    color: rgb(65, 65, 129);
+    margin-top: 2vh;
+    font-size: 25px;
+}
+.two_2{
+  height: 4vh;
+    width: 40%; 
+     margin-left: 16vh; 
+     justify-content: center;
+    display: flex;
+    align-items: center;
+    color: green;  
+    
+}
+.three_1{
+ height: 8vh;
+    width: 70%;  
+    margin-left: 2vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    color: rgb(65, 65, 129);
+    margin-top: 2vh;
+    font-size: 25px;  
+}
+.three_2{
+height: 4vh;
+    width: 40%;
+     margin-left: 16vh; 
+     justify-content: center;
+    display: flex;
+    align-items: center;
+    color: green;
+}
+.four_1{
+  height: 8vh;
+    width: 70%; 
+    margin-left: 2vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    color: rgb(65, 65, 129);
+    margin-top: 2vh;
+    font-size: 25px;    
+}
+.four_2{
+  height: 4vh;
+    width: 40%; 
+     margin-left: 16vh; 
+     justify-content: center;
+    display: flex;
+    align-items: center;
+    color: green;  
+}
+.un_1{
+    height: 8vh;
+    width: 70%;  
+    margin-left: 2vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    color: rgb(65, 65, 129);
+    margin-top: 2vh;
+    font-size: 25px;
+    
+
+}
+.un_2{
+    height: 4vh;
+    width: 40%;
+     margin-left: 16vh; 
+     justify-content: center;
+    display: flex;
+    align-items: center;
+    color: green;
+    
+}
+.deux_1{
+height: 8vh;
+    width: 70%;  
+    margin-left: 2vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    color: rgb(65, 65, 129);
+    margin-top: 2vh;
+    font-size: 25px;
+}
+.deux_2{
+  height: 4vh;
+    width: 40%; 
+     margin-left: 16vh; 
+     justify-content: center;
+    display: flex;
+    align-items: center;
+    color: green;  
+    
+}
+.trois_1{
+ height: 8vh;
+    width: 70%;  
+    margin-left: 2vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    color: rgb(65, 65, 129);
+    margin-top: 2vh;
+    font-size: 25px;  
+}
+.trois_2{
+height: 4vh;
+    width: 40%; 
+     margin-left: 16vh; 
+     justify-content: center;
+    display: flex;
+    align-items: center;
+    color: green;
+}
+.quatre_1{
+  height: 8vh;
+    width: 70%; 
+    margin-left: 2vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    color: rgb(65, 65, 129);
+    margin-top: 2vh;
+    font-size: 25px;    
+}
+.quatre_2{
+  height: 4vh;
+    width: 40%; 
+     margin-left: 16vh; 
+     justify-content: center;
+    display: flex;
+    align-items: center;
+    color: green;  
+}
+.thanks{
+    width: 98%;
+    height: 8vh;
+    justify-content: center;
+    display: flex;
+}
+.écrit{
+    width: 50%;
+    height: 7vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 25PX;
+    color: black;
+}
+.bien{
+   height: 10vh;
+    width: 70%;  
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+
+}
+.girl{
+height: 8vh;
+    width: 20%; 
+    margin: 1vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.boy{
+height: 8vh;
+    width: 50%; 
+    margin: 1vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.man{
+  height: 8vh;
+    width: 26%; 
+    margin: 1vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    
+}
+.boy a{
+    color: black;
+    font-size: 25px;
+    text-decoration: none;
+}
+.contact{
+ height: 8vh;
+    width: 30%;   
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.man a{
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    
+}
+.girl a{
+   color: black;
+    text-decoration: none;
+    font-size: 25px;
+    
+     
+}
